@@ -1,29 +1,49 @@
 <!-- SEO Meta -->
 <!--
-  Title: Panth Crosslinks — Automatic Internal Linking for Magento 2 (Hyva + Luma)
-  Description: Turn keywords in Magento 2 product, category, and CMS content into internal anchor links automatically. Admin grid for keyword-to-URL rules, reference by custom URL / product SKU / category ID, per-page and per-keyword limits, time-based activation, excluded-tag safety, nofollow support. Works identically on Hyva and Luma. Extracted from Panth_AdvancedSEO for standalone installation.
-  Keywords: magento 2 internal linking, magento 2 crosslinks, magento auto internal links, magento keyword links, magento 2 anchor injection, magento seo internal links, hyva internal linking, luma internal linking, magento 2 contextual links
+  Title: Magento 2 Auto Internal Linking Extension: Crosslinks for Hyva + Luma | Panth Infotech
+  Description: Panth Crosslinks automatically converts configured keywords in Magento 2 product, category, and CMS content into internal anchor links. Admin grid for rules, three reference types (URL, product SKU, category ID), per-page and per-keyword limits, time-based activation, excluded-tag safety, and nofollow support. Works on Magento 2.4.4 to 2.4.8 with PHP 8.1 to 8.4. Built by Top Rated Plus Magento developer Kishan Savaliya.
+  Keywords: magento 2 internal linking, magento 2 crosslinks extension, magento auto internal links, magento keyword links, magento 2 anchor injection, magento seo internal links, hyva internal linking, luma internal linking, magento 2 contextual links, magento 2 automatic crosslinks
   Author: Kishan Savaliya (Panth Infotech)
+  Canonical: https://kishansavaliya.com/magento-2-crosslinks.html
 -->
 
-# Panth Crosslinks — Automatic Internal Linking for Magento 2 (Hyva + Luma)
+# Magento 2 Auto Internal Linking Extension: Crosslinks for Hyva + Luma
 
 [![Magento 2.4.4 - 2.4.8](https://img.shields.io/badge/Magento-2.4.4%20--%202.4.8-orange?logo=magento&logoColor=white)](https://magento.com)
 [![PHP 8.1 - 8.4](https://img.shields.io/badge/PHP-8.1%20--%208.4-blue?logo=php&logoColor=white)](https://php.net)
-[![Hyva Compatible](https://img.shields.io/badge/Hyva-Compatible-14b8a6?logo=alpinedotjs&logoColor=white)](https://hyva.io)
-[![Luma Compatible](https://img.shields.io/badge/Luma-Compatible-orange)]()
+[![Hyva + Luma](https://img.shields.io/badge/Themes-Hyva%20%2B%20Luma-14b8a6)](https://www.hyva.io)
+[![Live Demo & Details](https://img.shields.io/badge/Live%20Demo%20%26%20Details-magento--2--crosslinks-0D9488?style=flat)](https://kishansavaliya.com/magento-2-crosslinks.html)
 [![Packagist](https://img.shields.io/badge/Packagist-mage2kishan%2Fmodule--crosslinks-orange?logo=packagist&logoColor=white)](https://packagist.org/packages/mage2kishan/module-crosslinks)
 [![Upwork Top Rated Plus](https://img.shields.io/badge/Upwork-Top%20Rated%20Plus-14a800?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~016dd1767321100e21)
 [![Website](https://img.shields.io/badge/Website-kishansavaliya.com-0D9488)](https://kishansavaliya.com)
-[![Get a Quote](https://img.shields.io/badge/Get%20a%20Quote-Free%20Estimate-DC2626)](https://kishansavaliya.com/get-quote)
 
-> **Automatic internal linking for Magento 2.** Pick a keyword, pick a destination (a URL, a product by SKU, or a category by ID), and the module injects a safe anchor tag into every matching product, category, and CMS description at render time. Respects excluded tags (headings, buttons, existing anchors), per-page and per-keyword limits, optional nofollow, optional scheduled activation windows, and defends against `javascript:` / `data:` / `vbscript:` URL schemes.
+> **Automatically turn keywords in your store content into internal links.** Panth Crosslinks scans product descriptions, category descriptions, and CMS pages at render time and injects anchor tags for every keyword you define. Set up rules once in the admin grid and they apply across your entire catalog without touching a single description by hand.
 
-Internal linking is one of the most durable on-site SEO signals a store can control, but building it by hand means editing every description whenever a new category launches. **Panth Crosslinks** replaces that manual work with a single admin grid: declare rules once, they apply everywhere.
+**Product page:** [kishansavaliya.com/magento-2-crosslinks.html](https://kishansavaliya.com/magento-2-crosslinks.html)
 
 ---
 
-## Need Custom Magento 2 Development?
+## Quick Answer
+
+**What is Panth Crosslinks?** It is a Magento 2 internal linking extension that reads an admin-managed list of keyword-to-URL rules and automatically injects anchor tags into product, category, and CMS content at render time.
+
+**What does it add to my store?**
+
+- An **admin grid** where you define keyword rules with a target URL, a product SKU, or a category ID.
+- **Automatic link injection** into product descriptions, short descriptions, category descriptions, CMS pages, and CMS blocks.
+- **Per-keyword and per-page limits** so pages never get over-linked.
+- **Time-based activation** so you can schedule campaign links with start and end dates.
+- **Safe rendering** that skips headings, existing anchors, buttons, scripts, and styles.
+
+**Which themes are supported?** Both **Hyva** and **Luma**. The replacement happens on the PHP side before the template renders, so the theme makes no difference.
+
+**What does it need?** Magento 2.4.4 to 2.4.8, PHP 8.1 to 8.4, and the free `mage2kishan/module-core` package.
+
+---
+
+## 🚀 Need Custom Magento 2 Development?
+
+> **Get a free quote for your project in 24 hours** for custom modules, Hyva themes, performance work, M1 to M2 migrations, and Adobe Commerce Cloud.
 
 <p align="center">
   <a href="https://kishansavaliya.com/get-quote">
@@ -35,245 +55,367 @@ Internal linking is one of the most durable on-site SEO signals a store can cont
 <tr>
 <td width="50%" align="center">
 
-### Kishan Savaliya
+### 🏆 Kishan Savaliya
 **Top Rated Plus on Upwork**
 
 [![Hire on Upwork](https://img.shields.io/badge/Hire%20on%20Upwork-Top%20Rated%20Plus-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~016dd1767321100e21)
 
+100% Job Success • 10+ Years Magento Experience
+Adobe Certified • Hyva Specialist
+
 </td>
 <td width="50%" align="center">
 
-### Panth Infotech Agency
+### 🏢 Panth Infotech Agency
+**Magento Development Team**
 
 [![Visit Agency](https://img.shields.io/badge/Visit%20Agency-Panth%20Infotech-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/agencies/1881421506131960778/)
+
+Custom Modules • Theme Design • Migrations
+Performance • SEO • Adobe Commerce Cloud
 
 </td>
 </tr>
 </table>
 
+**Visit our website:** [kishansavaliya.com](https://kishansavaliya.com) &nbsp;|&nbsp; **Get a quote:** [kishansavaliya.com/get-quote](https://kishansavaliya.com/get-quote)
+
 ---
 
 ## Table of Contents
 
-- [Preview](#preview)
-- [Features](#features)
-- [How It Works](#how-it-works)
+- [Who Is It For](#who-is-it-for)
+- [Key Features](#key-features)
+- [Screenshots](#screenshots)
 - [Compatibility](#compatibility)
 - [Installation](#installation)
 - [Configuration](#configuration)
 - [Managing Crosslink Rules](#managing-crosslink-rules)
-- [Security](#security)
-- [Troubleshooting](#troubleshooting)
+- [How It Works](#how-it-works)
+- [FAQ](#faq)
 - [Support](#support)
+- [About Panth Infotech](#about-panth-infotech)
+- [Quick Links](#quick-links)
 
 ---
 
-## Preview
+## Who Is It For
+
+- **SEO-focused merchants** who want consistent internal linking across a large catalog without editing every description manually.
+- **Content teams** that launch new category pages or promotions and need keyword links to go live the same day across hundreds of products.
+- **Stores with scheduled campaigns** that need crosslinks to turn on at a specific date and turn off automatically when the sale ends.
+- **Hyva and Luma stores** that want the same internal linking behavior regardless of which frontend theme they run.
+- **Developers** who need a clean, rule-based internal linking tool that fits inside an existing SEO workflow without breaking the rest of the page.
+
+---
+
+## Key Features
+
+### Keyword-to-Anchor Injection
+- **Case-insensitive, whole-word matching** so `bag` does not match `baggage` or `handbag`.
+- **Three reference types:** direct URL, product by SKU (resolved via `url_rewrite`), or category by category ID (resolved via `url_rewrite`).
+- **Applies to product descriptions, short descriptions, category descriptions, CMS pages, and CMS blocks** through Magento's output helper and CMS filter plugins.
+- **Rendered anchors carry `class="panth-crosslink"`** so you can style them from your theme CSS without touching other links.
+
+### Rule Management in the Admin Grid
+- **Full CRUD admin grid** at Admin → Panth Infotech → Crosslinks with filter, sort, and pagination.
+- **Mass actions:** enable, disable, or delete multiple rules at once.
+- **Store-view scope:** set `store_id = 0` to apply a rule everywhere, or pick a specific store view.
+- **Priority field:** higher-priority rules are processed first when the per-page link budget runs out.
+
+### Limits and Safety
+- **Per-keyword `Max Replacements`** caps how many times a single rule fires on one page.
+- **Per-page `Max Links per Page`** is a global ceiling set in configuration.
+- **Excluded tags** (h1 to h6, a, button, script, style by default) are never rewritten, configurable per store.
+- **Dangerous URL schemes** (`javascript:`, `data:`, `vbscript:`, `file:`) are rejected at render time even if they reach the database.
+
+### Time-Based Activation
+- **`Active From` and `Active To` date fields** on every rule, stored as `DATETIME` so schedules work past 2038.
+- **Store-level toggle** to enable or ignore time gating, so you can run always-on rules and scheduled rules on the same store.
+
+### Hyva + Luma Ready
+- **Works on both themes** because replacement runs on the PHP side through Magento output plugins and CMS filter decorators.
+- **No frontend JavaScript required.** The anchor tags are in the HTML before the browser sees the page.
+- **Ships a small CSS file** (`crosslinks.css`) with a teal underline preset that you can override in your theme.
+
+### Built to Last
+- **Clean constructor dependency injection** throughout, no ObjectManager calls.
+- **Full Page Cache friendly:** replacement runs inside Magento's content rendering pipeline, not in a cache-busting AJAX call.
+- **Translation ready:** every admin label uses Magento's `__()` function.
+- **Extracted from Panth_AdvancedSEO** for standalone installation; existing rules in `panth_seo_crosslink` from the advanced SEO module continue to work without a data migration.
+
+---
+
+## Screenshots
 
 ### Live walkthrough
 
-End-to-end admin flow — configure the module, add a keyword rule, save, and see the crosslink appear on the storefront. Click to play.
+End-to-end admin flow: configure the module, add a keyword rule, save, and see the crosslink appear on the storefront.
 
 ![Panth Crosslinks demo](docs/images/demo.gif)
 
 ### Admin
 
-**Global configuration** — toggle the module, cap links per page, set excluded tags, and enable time-based activation.
+**Global configuration** - toggle the module, cap links per page, set excluded tags, and enable time-based activation.
 
 ![Admin configuration](docs/images/admin-config.png)
 
-**Rules grid** — list every crosslink rule with keyword, reference type, target URL, placement toggles, store scope, schedule, and priority. Supports filters, mass actions, and inline store column resolution (`All Store Views` / `Main Website → Default Store View`).
+**Rules grid** - list every crosslink rule with keyword, reference type, target URL, placement toggles, store scope, schedule, and priority.
 
 ![Admin grid](docs/images/admin-grid.png)
 
-**Edit form — Category reference (all stores)** — link the keyword "bag" to Category by ID 4. Max Replacements = 2, Priority = 100, applies to product + category + CMS pages.
+**Edit form - Category reference (all stores)** - link the keyword "bag" to Category by ID 4. Max Replacements = 2, Priority = 100.
 
-![Admin edit form — category reference](docs/images/admin-edit-category.png)
+![Admin edit form - category reference](docs/images/admin-edit-category.png)
 
-**Edit form — Scheduled Custom URL** — Flash Sale rule active only between 01 Jan 2027 → 31 Dec 2027. Respects the store-level Time-Based Activation toggle.
+**Edit form - Scheduled Custom URL** - Flash Sale rule active only between 01 Jan 2027 and 31 Dec 2027.
 
-![Admin edit form — scheduled rule](docs/images/admin-edit-scheduled.png)
+![Admin edit form - scheduled rule](docs/images/admin-edit-scheduled.png)
 
-### Storefront — Hyvä
+### Storefront - Hyva
 
-**Product description (Affirm Water Bottle)** — `backpack` → Endeavor Daytrip Backpack SKU, `bag` → Bags category. Injected inline with the `panth-crosslink` class.
+**Product description (Affirm Water Bottle)** - `backpack` links to Endeavor Daytrip Backpack SKU, `bag` links to Bags category.
 
-![Hyvä product description](docs/images/hyva-product-water-bottle.png)
+![Hyva product description](docs/images/hyva-product-water-bottle.png)
 
-**Product description (Zing Jump Rope)** — `fitness` → Fitness Equipment category.
+**Product description (Zing Jump Rope)** - `fitness` links to Fitness Equipment category.
 
-![Hyvä product — fitness](docs/images/hyva-product-jump-rope.png)
+![Hyva product - fitness](docs/images/hyva-product-jump-rope.png)
 
-**Category description (Bags)** — `backpack`, `training`, `gear`, `bag`, `watch` rendered in the category intro.
+**Category description (Bags)** - `backpack`, `training`, `gear`, `bag`, `watch` rendered in the category intro.
 
-![Hyvä category — Bags](docs/images/hyva-category-bags.png)
+![Hyva category - Bags](docs/images/hyva-category-bags.png)
 
-**CMS page (`/crosslink-test`)** — links for every seeded keyword in a single paragraph, capped by `max_links_per_page`.
+**CMS page (`/crosslink-test`)** - links for every seeded keyword in a single paragraph.
 
-![Hyvä CMS page](docs/images/hyva-cms-test-page.png)
+![Hyva CMS page](docs/images/hyva-cms-test-page.png)
 
-### Storefront — Luma
+### Storefront - Luma
 
-**Product description (Affirm Water Bottle)** — same rules render identically on Luma's default template.
+**Product description (Affirm Water Bottle)** - same rules render identically on Luma's default template.
 
 ![Luma product description](docs/images/luma-product-water-bottle.png)
 
-**Product description (Zing Jump Rope)** — `fitness` → Fitness Equipment category.
+**Product description (Zing Jump Rope)** - `fitness` links to Fitness Equipment category.
 
-![Luma product — fitness](docs/images/luma-product-jump-rope.png)
+![Luma product - fitness](docs/images/luma-product-jump-rope.png)
 
-**Category description (Bags)** — `backpack`, `training`, `gear`, `bag`, `watch` rendered on the category intro.
+**Category description (Bags)** - `backpack`, `training`, `gear`, `bag`, `watch` rendered on the category intro.
 
-![Luma category — Bags](docs/images/luma-category-bags.png)
+![Luma category - Bags](docs/images/luma-category-bags.png)
 
-**CMS page (`/crosslink-test`)** — rules rendered via the CMS `FilterProvider` plugin on both block and page filters.
+**CMS page (`/crosslink-test`)** - rules rendered via the CMS FilterProvider plugin on both block and page filters.
 
 ![Luma CMS page](docs/images/luma-cms-test-page.png)
 
 ---
 
-## Features
-
-| Feature | Description |
-|---|---|
-| **Keyword-to-anchor replacement** | Case-insensitive, whole-word match. Inject into product descriptions, short descriptions, category descriptions, CMS pages, and CMS blocks. |
-| **Three reference types** | `url` (direct URL), `product_sku` (resolved via `url_rewrite`), `category_id` (resolved via `url_rewrite`). SKU and category references are looked up once per request and cached. |
-| **Excluded tags** | Keywords inside `<h1>`–`<h6>`, `<a>`, `<button>`, `<script>`, and `<style>` are never touched. Configurable. |
-| **Per-keyword `max_replacements`** | Cap how many times each rule fires across a single rendered page. |
-| **Per-page `max_links_per_page`** | Global ceiling to avoid over-optimisation. |
-| **Time-based activation** | Optional `active_from` / `active_to` gating per rule when the store-level toggle is enabled. |
-| **Store-scoped** | `store_id = 0` rules apply everywhere; non-zero rules are scoped to a specific store view. |
-| **Priority** | Higher-priority rules are processed first, so important keywords win the link budget. |
-| **Nofollow** | Per-rule toggle to add `rel="nofollow"` to the rendered anchor. |
-| **URL Title** | Optional `title` attribute on the rendered anchor. |
-| **Mass actions** | Enable, disable, or delete many rules at once from the admin grid. |
-| **Safe rendering** | Dangerous URL schemes (`javascript:`, `data:`, `vbscript:`, `file:`) are rejected at render time even if the row somehow got into the database. |
-
----
-
-## How It Works
-
-Six small pieces cooperate:
-
-1. **Admin grid** at `panth_crosslinks/crosslink/index` — standard Magento 2 UI component listing backed by the `panth_seo_crosslink` table.
-2. **Admin form** at `panth_crosslinks/crosslink/edit/id/<ID>` — reference-type switcher hides/shows the URL vs Reference-Value input depending on the selection.
-3. **`ReplacementService`** — HTML-aware engine. Splits the incoming markup into *text segments*, *tag segments*, and *excluded-tag blocks* so keywords inside headings, anchors, buttons, scripts, and styles are never touched.
-4. **`CatalogOutputPlugin`** — after-plugin on `Magento\Catalog\Helper\Output::productAttribute/categoryAttribute` — fires on `description` and `short_description` (product) and `description` (category).
-5. **`CmsFilterPlugin` + `CrosslinkFilterDecorator`** — wraps the CMS template filter returned by `FilterProvider` so `filter()` runs the replacement engine *after* Magento has processed widgets and directives.
-6. **Master switch + config** — admin toggles live at `panth_crosslinks/general/*` and are read per-store through a thin `Helper\Config` façade.
-
----
-
 ## Compatibility
 
-| Requirement | Supported |
+| Requirement | Versions Supported |
 |---|---|
 | Magento Open Source | 2.4.4, 2.4.5, 2.4.6, 2.4.7, 2.4.8 |
-| Adobe Commerce | 2.4.4 — 2.4.8 |
-| PHP | 8.1, 8.2, 8.3, 8.4 |
+| Adobe Commerce | 2.4.4, 2.4.5, 2.4.6, 2.4.7, 2.4.8 |
+| Adobe Commerce Cloud | 2.4.4 to 2.4.8 |
+| PHP | 8.1.x, 8.2.x, 8.3.x, 8.4.x |
 | Hyva Theme | 1.0+ (fully compatible) |
 | Luma Theme | Native support |
-| Panth Core | ^1.0 (installed automatically) |
+| Required Dependency | `mage2kishan/module-core` (free) |
 
 ---
 
 ## Installation
+
+### Composer Installation (Recommended)
 
 ```bash
 composer require mage2kishan/module-crosslinks
 bin/magento module:enable Panth_Core Panth_Crosslinks
 bin/magento setup:upgrade
 bin/magento setup:di:compile
+bin/magento setup:static-content:deploy -f
 bin/magento cache:flush
 ```
 
-### Verify
+### Manual Installation via ZIP
+
+1. Download the latest release from [Packagist](https://packagist.org/packages/mage2kishan/module-crosslinks) or from the [product page](https://kishansavaliya.com/magento-2-crosslinks.html).
+2. Extract it to `app/code/Panth/Crosslinks/` in your Magento install.
+3. Make sure `Panth_Core` is installed too (required dependency).
+4. Run the commands above starting from `bin/magento module:enable`.
+
+### Verify Installation
 
 ```bash
 bin/magento module:status Panth_Crosslinks
-# Module is enabled
+# Expected: Module is enabled
 ```
 
-Visit **Admin → Panth Infotech → Crosslinks** to see the empty grid.
+After install, open:
+```
+Admin → Panth Infotech → Crosslinks
+```
 
 ---
 
 ## Configuration
 
-Navigate to **Stores → Configuration → Panth Infotech → Crosslinks**, or click **Panth Infotech → Crosslinks Configuration** in the admin sidebar.
+Go to **Stores → Configuration → Panth Infotech → Crosslinks**, or use the **Crosslinks Configuration** link in the admin sidebar.
 
-| Setting | Default | What it controls |
-|---|---|---|
-| **Enable Auto Cross-Links** | Yes | Master switch. If No, no rules are injected regardless of grid state. |
-| **Max Links per Page** | 5 | Global ceiling on the total number of anchor tags injected into any single rendered page. |
-| **Excluded Tags** | `h1,h2,h3,h4,h5,h6,a,button,script,style` | Comma-separated list of HTML tags whose contents (including nested content) are never rewritten. |
-| **Enable Time-Based Activation** | No | When Yes, each rule's `Active From` and `Active To` timestamps gate whether the rule fires. When No, those fields are ignored. |
+| Setting | Group | Default | Description |
+|---|---|---|---|
+| Enable Auto Cross-Links | Auto Cross-Links | Yes | Master toggle. When No, no keyword rules are injected anywhere, regardless of individual rule state. |
+| Max Links per Page | Auto Cross-Links | 5 | Global ceiling on the total number of anchor tags injected into any single rendered page. Prevents over-optimization. |
+| Excluded Tags (comma-separated) | Auto Cross-Links | h1,h2,h3,h4,h5,h6,a,button,script,style | HTML tags whose contents are never rewritten. Keywords inside these tags are left as plain text. |
+| Enable Time-Based Activation | Auto Cross-Links | No | When Yes, each rule's Active From and Active To date fields gate whether the rule fires. When No, all active rules are always eligible. |
 
-Each setting is resolved at *store-view* scope, so you can have different link budgets and excluded tags per store.
+Each setting resolves at store-view scope, so you can have different link budgets and excluded tag lists per store.
 
 ---
 
 ## Managing Crosslink Rules
 
-Open **Admin → Panth Infotech → Crosslinks** to reach the grid.
+Open **Admin → Panth Infotech → Crosslinks** to reach the rules grid.
 
-### Fields
+### Rule Fields
 
 | Field | Description |
 |---|---|
-| **Keyword** | Case-insensitive phrase the engine searches for. Whole-word boundaries only. |
-| **Reference Type** | `Custom URL` — use the **URL** field directly. `Product by SKU` — look up the product's storefront path. `Category by ID` — look up the category's storefront path. |
-| **URL** | Used only when Reference Type = Custom URL. Accepts relative paths (`/category/shoes.html`) or absolute URLs. |
-| **Reference Value** | Used for SKU or category ID. Stored as a string for SKU, parsed as `int` for category IDs. |
-| **URL Title** | Optional `title` attribute on the rendered anchor. |
-| **Store View** | `0` applies to all stores; any non-zero value restricts the rule to that store view. |
-| **Active** | Per-row enable/disable. |
-| **Active From / Active To** | Only evaluated when the store-level time-activation flag is enabled. |
-| **Apply to Product / Category / CMS** | Three independent checkboxes. Rules fire only in surfaces that are checked. |
-| **Max Replacements** | Per-rule cap. After N hits across the current page, the rule stops matching. |
-| **Nofollow** | Adds `rel="nofollow"` to the rendered anchor. |
-| **Priority** | Higher values are processed first when the per-page link budget is tight. |
+| Keyword | Case-insensitive phrase the engine searches for. Whole-word boundaries only. |
+| Reference Type | `Custom URL` uses the URL field directly. `Product by SKU` resolves the product's storefront path. `Category by ID` resolves the category's storefront path. |
+| URL | Used only when Reference Type is Custom URL. Accepts relative paths (`/category/shoes.html`) or absolute URLs. |
+| Reference Value | The SKU (for Product by SKU) or the category ID (for Category by ID). |
+| URL Title | Optional `title` attribute on the rendered anchor. |
+| Store View | `0` applies to all stores. A non-zero value restricts the rule to that store view. |
+| Active | Per-row enable/disable toggle. |
+| Active From / Active To | Start and end dates, evaluated only when the store-level time-activation setting is on. |
+| Apply to Product / Category / CMS | Three independent toggles. A rule fires only in the surfaces that are checked. |
+| Max Replacements | Per-rule cap. After N matches on the current page, this rule stops. |
+| Nofollow | Adds `rel="nofollow"` to the rendered anchor. |
+| Priority | Higher values are processed first when the per-page link budget is tight. |
 
-### Mass actions
+### Mass Actions
 
-Select rows and choose **Enable**, **Disable**, or **Delete** from the grid mass-action menu.
-
----
-
-## Security
-
-- Admin controllers extend `Magento\Backend\App\Action`. Every CRUD path declares its own `ADMIN_RESOURCE` constant and ACL is enforced via `_isAllowed()`.
-- `Save` and `MassDelete` / `MassStatus` implement `HttpPostActionInterface` — GET requests are rejected. Form-key validation runs on every POST.
-- All DB writes use prepared parameters (`$adapter->update($table, $row, ['id = ?' => $id])`) — no SQL concatenation.
-- The anchor builder rejects dangerous URL schemes (`javascript:`, `data:`, `vbscript:`, `file:`) at render time and runs every user-supplied field (URL, title, matched text) through `htmlspecialchars(ENT_QUOTES | ENT_HTML5)`.
-- The `Save` controller validates that the keyword does not contain `<` or `>` to prevent admin users from stashing HTML into the pattern column.
+Select rows and choose **Enable**, **Disable**, or **Delete** from the grid mass-action menu to update many rules at once.
 
 ---
 
-## Troubleshooting
+## How It Works
 
-### No links appearing on the frontend
+1. **Admin grid** stores rules in the `panth_seo_crosslink` table with keyword, reference type, limits, store scope, and schedule.
+2. On each page render, the `CatalogOutputPlugin` fires after Magento renders product and category attribute values and passes the HTML to the `ReplacementService`.
+3. The `CmsFilterPlugin` wraps the CMS template filter so the replacement engine runs after Magento has processed widgets and directives.
+4. The `ReplacementService` splits the incoming markup into text nodes and tag nodes. Keywords are matched only inside text nodes, never inside tag attributes or content that falls inside excluded tags.
+5. Rules are applied in priority order. Each match consumes one slot from the rule's `Max Replacements` counter and one slot from the global `Max Links per Page` counter.
+6. After all rules run, placeholder tokens are replaced with real anchor tags. This two-pass approach stops later rules from re-entering links built by earlier rules.
+7. The rendered anchor carries `class="panth-crosslink"` and optionally `rel="nofollow"` and a `title` attribute, as configured.
 
-1. Flush caches: `bin/magento cache:flush`.
-2. Confirm **Enable Auto Cross-Links** is Yes at the store-view scope you are browsing.
-3. Confirm the rule's **Active** flag is Yes and its **Apply to Product / Category / CMS** checkbox matches the surface you are testing.
-4. If using Time-Based Activation, check `Active From` / `Active To` cover *now*.
+---
 
-### A keyword is being linked inside a heading
+## FAQ
 
-The headings tag list (`h1`–`h6`) is in **Excluded Tags** by default. If you removed it or misspelled a tag name, add it back.
+### Does this work on Hyva themes?
+Yes. The replacement runs on the PHP side through Magento output plugins, so there is no theme-specific JavaScript involved. The same code produces the same result on Hyva and Luma.
 
-### Too many links on one page
+### Will keywords match inside headings or existing links?
+No. Headings (`h1` to `h6`), anchor tags, buttons, scripts, and styles are in the excluded tags list by default. You can add or remove tags in configuration.
 
-Lower **Max Links per Page** (config) or lower a rule's **Max Replacements**.
+### Can I link to a product or category without knowing the URL?
+Yes. Set Reference Type to `Product by SKU` and enter the SKU, or set it to `Category by ID` and enter the category ID. The module looks up the current storefront URL via Magento's `url_rewrite` table on every render.
 
-### A product SKU or category ID resolves to an empty link
+### Does it work with scheduled promotions?
+Yes. Enable Time-Based Activation in configuration, then set Active From and Active To dates on each rule. Dates are stored as `DATETIME`, so schedules work past 2038.
 
-Confirm the URL rewrite exists — `select request_path from url_rewrite where entity_type='product' and entity_id=<ID> and store_id in (0, <STORE>)`. If no row exists, the rule's matched text is rendered as plain text (no broken anchor).
+### Will it slow down my pages?
+The replacement engine splits HTML into segments and applies regex substitution in memory. For typical page content the overhead is not noticeable. If you notice a difference, lower Max Links per Page or reduce the number of active rules.
+
+### Can I stop the module from linking the same keyword more than once per page?
+Yes. Set Max Replacements on the rule to `1`. That rule will inject at most one anchor per rendered page.
+
+### Does it break Full Page Cache?
+No. Replacement runs inside Magento's rendering pipeline, so the output is the same on every request. FPC caches the fully rendered HTML including the injected anchors.
+
+### Does it work with multi-store setups?
+Yes. Settings resolve at store-view scope. You can have different link budgets, excluded tag lists, and rule sets per store. Rules with `store_id = 0` apply globally; non-zero rules are scoped to a specific store view.
+
+### Does Panth Crosslinks need Panth Core?
+Yes. `mage2kishan/module-core` is a free, required dependency that Composer installs for you automatically.
 
 ---
 
 ## Support
 
-- **Agency:** [Panth Infotech on Upwork](https://www.upwork.com/agencies/1881421506131960778/)
-- **Direct:** [kishansavaliya.com](https://kishansavaliya.com) — [Get a free quote](https://kishansavaliya.com/get-quote)
+| Channel | Contact |
+|---|---|
+| Product Page | [kishansavaliya.com/magento-2-crosslinks.html](https://kishansavaliya.com/magento-2-crosslinks.html) |
+| Email | kishansavaliyakb@gmail.com |
+| Website | [kishansavaliya.com](https://kishansavaliya.com) |
+| WhatsApp | +91 84012 70422 |
+| GitHub Issues | [github.com/mage2sk/module-crosslinks/issues](https://github.com/mage2sk/module-crosslinks/issues) |
+| Upwork (Top Rated Plus) | [Hire Kishan Savaliya](https://www.upwork.com/freelancers/~016dd1767321100e21) |
+| Upwork Agency | [Panth Infotech](https://www.upwork.com/agencies/1881421506131960778/) |
+
+Response time: 1-2 business days.
+
+### 💼 Need Custom Magento Development?
+
+Looking for **custom Magento module development**, **Hyva theme work**, **store migrations**, or **performance tuning**? Get a free quote in 24 hours:
+
+<p align="center">
+  <a href="https://kishansavaliya.com/get-quote">
+    <img src="https://img.shields.io/badge/%F0%9F%92%AC%20Get%20a%20Free%20Quote-kishansavaliya.com%2Fget--quote-DC2626?style=for-the-badge" alt="Get a Free Quote" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.upwork.com/freelancers/~016dd1767321100e21">
+    <img src="https://img.shields.io/badge/Hire%20Kishan-Top%20Rated%20Plus-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire on Upwork" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.upwork.com/agencies/1881421506131960778/">
+    <img src="https://img.shields.io/badge/Visit-Panth%20Infotech%20Agency-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Visit Agency" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://kishansavaliya.com/magento-2-crosslinks.html">
+    <img src="https://img.shields.io/badge/View%20Product%20Page-magento--2--crosslinks-0D9488?style=for-the-badge" alt="View Product Page" />
+  </a>
+</p>
+
+---
+
+## About Panth Infotech
+
+Built and maintained by **Kishan Savaliya** ([kishansavaliya.com](https://kishansavaliya.com)), a **Top Rated Plus** Magento developer on Upwork with 10+ years of eCommerce experience.
+
+**Panth Infotech** is a Magento 2 development agency that builds high quality, security focused extensions and themes for both Hyva and Luma storefronts. The extension suite covers SEO, performance, checkout, product presentation, customer engagement, and store management, with each module built to MEQP standards and tested across Magento 2.4.4 to 2.4.8.
+
+Browse the full extension catalog on our [Magento extensions page](https://kishansavaliya.com/magento-extensions.html) or on [Packagist](https://packagist.org/packages/mage2kishan/).
+
+---
+
+## Quick Links
+
+| Resource | Link |
+|---|---|
+| 🛒 **Product Page** | [magento-2-crosslinks.html](https://kishansavaliya.com/magento-2-crosslinks.html) |
+| 📦 **Packagist** | [mage2kishan/module-crosslinks](https://packagist.org/packages/mage2kishan/module-crosslinks) |
+| 🐙 **GitHub** | [mage2sk/module-crosslinks](https://github.com/mage2sk/module-crosslinks) |
+| 🌐 **Website** | [kishansavaliya.com](https://kishansavaliya.com) |
+| 💬 **Free Quote** | [kishansavaliya.com/get-quote](https://kishansavaliya.com/get-quote) |
+| 👨‍💻 **Upwork (Top Rated Plus)** | [Hire Kishan Savaliya](https://www.upwork.com/freelancers/~016dd1767321100e21) |
+| 🏢 **Upwork Agency** | [Panth Infotech](https://www.upwork.com/agencies/1881421506131960778/) |
+| 📧 **Email** | kishansavaliyakb@gmail.com |
+| 📱 **WhatsApp** | +91 84012 70422 |
+
+---
+
+<p align="center">
+  <strong>Ready to build consistent internal links across your entire catalog?</strong><br/>
+  <a href="https://kishansavaliya.com/magento-2-crosslinks.html">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20See%20Crosslinks%20%E2%86%92-Product%20Page%20%26%20Demo-DC2626?style=for-the-badge" alt="See Crosslinks" />
+  </a>
+</p>
+
+---
+
+**SEO Keywords:** magento 2 internal linking, magento 2 crosslinks, magento 2 crosslinks extension, magento 2 crosslinks module, magento auto internal links, magento keyword links, magento 2 anchor injection, magento seo internal links, hyva internal linking, luma internal linking, magento 2 contextual links, magento 2 automatic crosslinks, magento 2 keyword to url, magento 2 link injection, magento 2 seo links, magento 2 cms crosslinks, magento 2 product description links, magento 2 category description links, magento 2 scheduled links, magento 2 nofollow links, magento 2 internal seo extension, magento 2.4.8 internal linking, php 8.4 magento crosslinks, mage2kishan crosslinks, panth crosslinks, panth infotech, hire magento developer, top rated plus upwork, kishan savaliya magento, custom magento development

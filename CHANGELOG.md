@@ -4,6 +4,14 @@ All notable changes to this extension are documented here. The format is
 based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this
 project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.0.7]
+
+### Changed
+- README fully rewritten: structured sections matching the Panth Infotech
+  template (Quick Answer, Key Features, Configuration table, FAQ, Quick Links),
+  screenshots section preserved, SEO meta block updated with canonical URL,
+  banned filler words removed, no em-dashes.
+
 ## [1.0.2]
 
 ### Fixed
