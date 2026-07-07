@@ -27,7 +27,7 @@ class MassStatus extends AbstractAction implements HttpPostActionInterface
     {
         $resultRedirect = $this->resultRedirectFactory->create();
         $status = (int) $this->getRequest()->getParam('status');
-        // Restrict to 0|1 explicitly so URL tampering cannot write arbitrary values.
+
         $status = $status === 1 ? 1 : 0;
 
         try {

@@ -10,19 +10,10 @@ use Panth\Crosslinks\Helper\Config as CrosslinksConfig;
 use Panth\Crosslinks\Model\Config\Source\CrosslinkReferenceType;
 use Panth\Crosslinks\Model\ResourceModel\Crosslink\CollectionFactory;
 
-/**
- * Core crosslink replacement engine.
- *
- * Injects internal link anchors into HTML content for active crosslink keywords.
- * Operates ONLY on visible text nodes — never modifies content inside excluded
- * HTML tags (anchors, headings, buttons, scripts, styles, etc.).
- */
 class ReplacementService
 {
-    /** @var array<string, Crosslink[]>  Runtime cache keyed by "{storeId}_{pageType}" */
     private array $crosslinkCache = [];
 
-    /** @var array<string, string|null> Runtime cache for resolved reference URLs */
     private array $resolvedUrlCache = [];
 
     public function __construct(
@@ -34,14 +25,6 @@ class ReplacementService
     ) {
     }
 
-    /**
-     * Process HTML content and inject crosslink anchors.
-     *
-     * @param string $html       Raw HTML to process.
-     * @param string $pageType   One of 'product', 'category', 'cms'.
-     * @param int    $storeId    Current store view ID.
-     * @return string Modified HTML with crosslink anchors injected.
-     */
     public function processContent(string $html, string $pageType, int $storeId): string
     {
         if ($html === '') {
@@ -57,7 +40,6 @@ class ReplacementService
         $excludedTags = $this->getExcludedTags($storeId);
         $totalReplacements = 0;
 
-        /** @var array<int, int> $keywordReplacementCounts crosslink_id => count */
         $keywordReplacementCounts = [];
 
         $segments = $this->splitHtmlSegments($html, $excludedTags);
@@ -76,12 +58,6 @@ class ReplacementService
 
             $text = $segment['content'];
 
-            // Placeholders insulate newly-inserted anchors from being re-matched
-            // by subsequent keywords. e.g. without this, injecting an anchor for
-            // "bag" whose href contains "/gear/" would let the next keyword
-            // "gear" match inside the anchor's attribute, producing nested <a>s.
-            // We use `__PCL{n}__` — double-underscore wrappers ensure \b word
-            // boundaries cannot match any keyword inside the placeholder token.
             $placeholders = [];
             $placeholderIndex = 0;
 
@@ -145,13 +121,6 @@ class ReplacementService
         return $result;
     }
 
-    /**
-     * Split HTML into segments, tracking which are inside excluded tags.
-     *
-     * @param string   $html
-     * @param string[] $excludedTags
-     * @return array<int, array{type: string, content: string}>
-     */
     private function splitHtmlSegments(string $html, array $excludedTags): array
     {
         if (empty($excludedTags)) {
@@ -247,12 +216,6 @@ class ReplacementService
         return $segments;
     }
 
-    /**
-     * Split a string of HTML into tag segments and text segments.
-     *
-     * @param string $html
-     * @return array<int, array{type: string, content: string}>
-     */
     private function splitTagsAndText(string $html): array
     {
         $parts = preg_split('/(<[^>]*>)/s', $html, -1, PREG_SPLIT_DELIM_CAPTURE | PREG_SPLIT_NO_EMPTY);
@@ -272,14 +235,6 @@ class ReplacementService
         return $segments;
     }
 
-    /**
-     * Build an anchor tag for a crosslink.
-     *
-     * Resolves the destination URL based on the crosslink's reference type.
-     * Strips dangerous URL schemes (javascript:, data:, vbscript:, file:) so
-     * admin-curated values cannot inject XSS, and HTML-encodes every piece of
-     * user-controlled content written into the rendered anchor.
-     */
     private function buildAnchor(Crosslink $crosslink, string $matchedText, int $currentStoreId): string
     {
         $resolvedUrl = $this->resolveUrl($crosslink, $currentStoreId);
@@ -287,15 +242,10 @@ class ReplacementService
             return $matchedText;
         }
 
-        // Defense-in-depth: block dangerous URL schemes in case an admin
-        // bypassed controller validation or the row was inserted directly.
         if (preg_match('#^\s*(javascript|data|vbscript|file)\s*:#i', $resolvedUrl)) {
             return $matchedText;
         }
 
-        // Skip self-referencing links: a keyword that resolves to the page
-        // currently being rendered just reloads the page and dilutes the SEO
-        // signal a crosslink is meant to give.
         if ($this->isSelfReferencingUrl($resolvedUrl)) {
             return $matchedText;
         }
@@ -303,9 +253,6 @@ class ReplacementService
         $url = htmlspecialchars($resolvedUrl, ENT_QUOTES | ENT_HTML5, 'UTF-8');
         $title = htmlspecialchars($crosslink->getUrlTitle(), ENT_QUOTES | ENT_HTML5, 'UTF-8');
 
-        // `panth-crosslink` class lets themes style injected links independently
-        // of other anchors (e.g. to keep an underline when the surrounding prose
-        // strips it).
         $attrs = 'href="' . $url . '" class="panth-crosslink"';
         if ($title !== '') {
             $attrs .= ' title="' . $title . '"';
@@ -317,17 +264,6 @@ class ReplacementService
         return '<a ' . $attrs . '>' . htmlspecialchars($matchedText, ENT_QUOTES | ENT_HTML5, 'UTF-8', false) . '</a>';
     }
 
-    /**
-     * True when $resolvedUrl normalises to the same path as the current
-     * storefront request — i.e. the crosslink would link the page to itself.
-     * Compares paths only, so host/scheme/querystring/fragment are ignored.
-     *
-     * Reads getOriginalPathInfo() (the user-visible SEO URL, e.g.
-     * "/magento-2-malware-scanner.html") rather than getPathInfo() — the
-     * latter returns the post-rewrite internal route ("/catalog/product/
-     * view/id/82") which never matches the rewrite path stored against
-     * the crosslink rule.
-     */
     private function isSelfReferencingUrl(string $resolvedUrl): bool
     {
         $currentPath = $this->normalisePath((string) $this->request->getOriginalPathInfo());
@@ -345,15 +281,6 @@ class ReplacementService
         return strtolower($path);
     }
 
-    /**
-     * Resolve the final URL for a crosslink based on its reference type.
-     *
-     * @param Crosslink $crosslink       The crosslink rule to resolve.
-     * @param int       $currentStoreId  The store being rendered for — url_rewrite
-     *                                   rows are keyed by actual store_id (1, 2, …),
-     *                                   never 0, so we always look up against the
-     *                                   current store, not the crosslink's scope.
-     */
     private function resolveUrl(Crosslink $crosslink, int $currentStoreId): ?string
     {
         $referenceType = $crosslink->getReferenceType();
@@ -385,9 +312,6 @@ class ReplacementService
         return $resolvedUrl;
     }
 
-    /**
-     * Look up a product's storefront URL from `url_rewrite` by SKU.
-     */
     private function resolveProductUrl(string $sku, int $storeId): ?string
     {
         if ($sku === '') {
@@ -427,9 +351,6 @@ class ReplacementService
         return '/' . ltrim((string) $requestPath, '/');
     }
 
-    /**
-     * Look up a category's storefront URL from `url_rewrite` by category ID.
-     */
     private function resolveCategoryUrl(int $categoryId, int $storeId): ?string
     {
         if ($categoryId <= 0) {
@@ -457,11 +378,6 @@ class ReplacementService
         return '/' . ltrim((string) $requestPath, '/');
     }
 
-    /**
-     * Load active crosslinks for the given page type and store, ordered by priority DESC.
-     *
-     * @return Crosslink[]
-     */
     private function loadCrosslinks(string $pageType, int $storeId): array
     {
         $cacheKey = $storeId . '_' . $pageType;
@@ -492,18 +408,12 @@ class ReplacementService
 
         $collection->setOrder('priority', 'DESC');
 
-        /** @var Crosslink[] $items */
         $items = $collection->getItems();
         $this->crosslinkCache[$cacheKey] = array_values($items);
 
         return $this->crosslinkCache[$cacheKey];
     }
 
-    /**
-     * Get the list of HTML tags to exclude from crosslink replacement.
-     *
-     * @return string[]
-     */
     private function getExcludedTags(int $storeId): array
     {
         $raw = $this->config->getExcludedTags($storeId);

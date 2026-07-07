@@ -8,13 +8,8 @@ use Magento\Store\Model\StoreManagerInterface;
 use Panth\Crosslinks\Helper\Config as CrosslinksConfig;
 use Panth\Crosslinks\Model\Crosslink\ReplacementService;
 
-/**
- * After-plugin on Catalog\Helper\Output to inject crosslink anchors
- * into product and category description attributes.
- */
 class CatalogOutputPlugin
 {
-    /** Attributes eligible for crosslink injection */
     private const PRODUCT_ATTRIBUTES = ['description', 'short_description'];
     private const CATEGORY_ATTRIBUTES = ['description'];
 
@@ -25,11 +20,6 @@ class CatalogOutputPlugin
     ) {
     }
 
-    /**
-     * Inject crosslinks into product description/short_description.
-     *
-     * @SuppressWarnings(PHPMD.UnusedFormalParameter)
-     */
     public function afterProductAttribute(
         Output $subject,
         ?string $result,
@@ -54,11 +44,6 @@ class CatalogOutputPlugin
         return $this->replacementService->processContent($result, 'product', $storeId);
     }
 
-    /**
-     * Inject crosslinks into category description.
-     *
-     * @SuppressWarnings(PHPMD.UnusedFormalParameter)
-     */
     public function afterCategoryAttribute(
         Output $subject,
         ?string $result,

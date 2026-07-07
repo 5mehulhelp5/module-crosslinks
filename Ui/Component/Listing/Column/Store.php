@@ -5,12 +5,6 @@ namespace Panth\Crosslinks\Ui\Component\Listing\Column;
 
 use Magento\Store\Ui\Component\Listing\Column\Store as BaseStore;
 
-/**
- * Crosslink grid stores a single int in `store_id`. The base Magento class
- * uses `!empty($item[$storeKey])` which treats integer 0 (All Store Views)
- * as empty and renders nothing. This subclass normalises the value to an
- * array before delegating to the parent renderer.
- */
 class Store extends BaseStore
 {
     public function prepareDataSource(array $dataSource)

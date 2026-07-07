@@ -5,18 +5,12 @@ namespace Panth\Crosslinks\Model\Config\Source;
 
 use Magento\Framework\Data\OptionSourceInterface;
 
-/**
- * Source model for crosslink reference types.
- */
 class CrosslinkReferenceType implements OptionSourceInterface
 {
     public const TYPE_URL = 'url';
     public const TYPE_PRODUCT_SKU = 'product_sku';
     public const TYPE_CATEGORY_ID = 'category_id';
 
-    /**
-     * @inheritDoc
-     */
     public function toOptionArray(): array
     {
         return [

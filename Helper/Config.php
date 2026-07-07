@@ -6,10 +6,6 @@ namespace Panth\Crosslinks\Helper;
 use Magento\Framework\App\Config\ScopeConfigInterface;
 use Magento\Store\Model\ScopeInterface;
 
-/**
- * Config reader for the Crosslinks module. All admin toggles live
- * under `panth_crosslinks/general/*`.
- */
 class Config
 {
     public const XML_ENABLED              = 'panth_crosslinks/general/crosslinks_enabled';

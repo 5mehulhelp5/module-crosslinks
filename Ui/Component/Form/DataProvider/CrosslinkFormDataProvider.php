@@ -35,7 +35,6 @@ class CrosslinkFormDataProvider extends AbstractDataProvider
             $this->loadedData[$item->getId()] = $item->getData();
         }
 
-        // For new entities, provide empty defaults keyed by empty string
         if (empty($this->loadedData)) {
             $this->loadedData[''] = [
                 'is_active'        => 1,

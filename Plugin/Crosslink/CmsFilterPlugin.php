@@ -8,10 +8,6 @@ use Magento\Store\Model\StoreManagerInterface;
 use Panth\Crosslinks\Helper\Config as CrosslinksConfig;
 use Panth\Crosslinks\Model\Crosslink\ReplacementService;
 
-/**
- * After-plugin on CMS Template FilterProvider to inject crosslink anchors
- * into CMS page/block content after Magento processes widgets and directives.
- */
 class CmsFilterPlugin
 {
     public function __construct(
@@ -21,11 +17,6 @@ class CmsFilterPlugin
     ) {
     }
 
-    /**
-     * Intercept getPageFilter to wrap the returned filter with crosslink processing.
-     *
-     * @SuppressWarnings(PHPMD.UnusedFormalParameter)
-     */
     public function afterGetPageFilter(FilterProvider $subject, object $result): object
     {
         if (!$this->isEnabled()) {
@@ -40,11 +31,6 @@ class CmsFilterPlugin
         );
     }
 
-    /**
-     * Intercept getBlockFilter to wrap the returned filter with crosslink processing.
-     *
-     * @SuppressWarnings(PHPMD.UnusedFormalParameter)
-     */
     public function afterGetBlockFilter(FilterProvider $subject, object $result): object
     {
         if (!$this->isEnabled()) {

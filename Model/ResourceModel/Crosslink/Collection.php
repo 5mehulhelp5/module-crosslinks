@@ -21,58 +21,37 @@ class Collection extends AbstractCollection implements SearchResultInterface
         $this->_init(Crosslink::class, CrosslinkResource::class);
     }
 
-    /**
-     * @inheritdoc
-     */
     public function getAggregations()
     {
         return $this->aggregations;
     }
 
-    /**
-     * @inheritdoc
-     */
     public function setAggregations($aggregations)
     {
         $this->aggregations = $aggregations;
         return $this;
     }
 
-    /**
-     * @inheritdoc
-     */
     public function getSearchCriteria()
     {
         return null;
     }
 
-    /**
-     * @inheritdoc
-     */
     public function setSearchCriteria(?SearchCriteriaInterface $searchCriteria = null)
     {
         return $this;
     }
 
-    /**
-     * @inheritdoc
-     */
     public function getTotalCount()
     {
         return $this->getSize();
     }
 
-    /**
-     * @inheritdoc
-     */
     public function setTotalCount($totalCount)
     {
         return $this;
     }
 
-    /**
-     * @inheritdoc
-     */
     public function setItems(?array $items = null)
     {
         return $this;

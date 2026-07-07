@@ -31,8 +31,6 @@ class Save extends AbstractAction implements HttpPostActionInterface
             return $resultRedirect->setPath('*/*/');
         }
 
-        // FormKey validation is performed by the Magento\Backend\App\Action
-        // parent dispatch() method, but we guard explicitly too.
         $formKeyParam = (string) $request->getParam('form_key');
         if ($formKeyParam === '') {
             $this->messageManager->addErrorMessage(__('Invalid form key. Please refresh the page and try again.'));
